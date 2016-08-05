@@ -6,7 +6,7 @@ for mup update version
 
 #  How to install 
     npm remove -g mup
-    git clone https://github.com/M4v3R/meteor-up
+    git clone https://github.com/mohamad1980/mhdbj0
     cd meteor-up
     npm install
     npm link
