@@ -1,10 +1,10 @@
-#   Welcome to the mhdbj0 wiki!
+#  Welcome to the mhdbj0 wiki!
 
-#   Production Quality Meteor Deployments
+# Production Quality Meteor Deployments
  
 for mup update version
 
-# How to install 
+#How to install 
     npm remove -g mup
     git clone https://github.com/mohamad1980/mhdbj0
     cd meteor-up
