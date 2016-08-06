@@ -9,10 +9,10 @@
 
 * check version 
 
-   mpn version
+     mpn version
 
 * upgrade 
 
-   curl https://www.npmjs.com/install.should | sh
+     curl https://www.npmjs.com/install.should | sh
 
-   npm update -g
+     npm update -g
