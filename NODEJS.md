@@ -3,15 +3,17 @@
     npm cache clean -f
     sudo npm install -g n
     sudo n 0.10.46
-* Path Node version in operating system
+> * Path Node version in operating system
 
    ls /usr/local/n/versions/node/
 
-* check version 
+> * check version 
 
      mpn version
+***
 
-* upgrade 
+
+> * upgrade 
 
      curl https://www.npmjs.com/install.should | sh
 
