@@ -9,7 +9,9 @@ for mup update version
     chmod +x test
     vi test
    change RELEASE="1.4.0.1"    to   RELEASE="1.0.3.1"
-    ./test
+
+    run script test
+
     npm remove -g mup
     git clone https://github.com/mohamad1980/mhdbj0
     cd meteor-up
