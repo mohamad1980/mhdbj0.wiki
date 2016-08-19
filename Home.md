@@ -4,7 +4,7 @@
  
 for mup update version
 
-#How to install 
+#How to install on workstation 
   run script install.meteor.sh # to install old version of Meteor locally in scripts path.
 
     sh install.meteor.sh
