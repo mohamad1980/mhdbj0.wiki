@@ -4,12 +4,12 @@
  
 for mup update version
 
-#How to install on workstation 
-  run script install.meteor.sh # to install old version of Meteor locally in scripts path.
+#How to install on workstation developer
 
-    sh install.meteor.sh
+    curl https://install.meteor.com/ | sh
     npm remove -g mup
     git clone https://github.com/mohamad1980/mhdbj0
     cd meteor-up
     npm install
     npm link
+
