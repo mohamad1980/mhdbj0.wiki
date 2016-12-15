@@ -10,7 +10,7 @@ for mup update version
     apt-get install nodejs-legacy
     npm -g install npm@latest   
     git clone https://github.com/mohamad1980/mhdbj0
-    cd meteor-up
+    cd  mhdbj0
     npm install
     npm link
 
